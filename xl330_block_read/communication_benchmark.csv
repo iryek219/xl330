@@ -1,0 +1,5 @@
+actuators,sequential_batch_ms,block_batch_ms,block_predicted_ms,sequential_supply_mA,block_supply_mA
+2,74.083,37,37.478,52,50
+8,295.978,149,149.912,150,149
+12,444.094,224,224.868,215,224
+18,666.124,336,337.302,314,312

@@ -1,0 +1,5 @@
+actuator_count,sequential_batch_ms,block_batch_ms,supply_current_mA,speedup
+2,74.083,37,50,2.0022
+8,295.978,149,149,1.9864
+12,444.094,224,224,1.9826
+18,666.124,336,312,1.9825
