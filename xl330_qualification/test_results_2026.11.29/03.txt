@@ -1,0 +1,119 @@
+
+XL330 inspection
+============
+Communication: OK
+Model number: 1200
+Firmware version: 52
+Operating mode: 3
+Torque enable: 0
+Present position: 2047
+Present velocity: 1
+Present current: 0
+Input voltage: 47
+Temperature: 21
+Hardware error: 0
+
+
+
+XL330 movement test
+===================
+Initial position: 180.14
+
+Target: 190.14 degrees
+Actual: 180.14
+Actual: 180.14
+Actual: 181.72
+Actual: 183.13
+Actual: 184.36
+Actual: 185.94
+Actual: 187.44
+Actual: 188.94
+Actual: 189.73
+Target reached.
+
+Target: 170.14 degrees
+Actual: 189.73
+Actual: 189.64
+Actual: 188.58
+Actual: 187.09
+Actual: 185.77
+Actual: 184.36
+Actual: 182.78
+Actual: 181.37
+Actual: 179.87
+Actual: 178.46
+Actual: 177.14
+Actual: 175.65
+Actual: 174.42
+Actual: 172.92
+Actual: 171.60
+Actual: 170.63
+Target reached.
+
+Target: 180.14 degrees
+Actual: 170.63
+Actual: 170.63
+Actual: 171.86
+Actual: 173.27
+Actual: 174.77
+Actual: 176.26
+Actual: 177.76
+Actual: 179.17
+Target reached.
+
+Movement test completed.
+Torque disabled.
+
+
+XL330 power test
+=================
+
+Idle Current: 0.04 at 5.0V
+Max Current: 0.05 at 5.0V
+
+Initial position: 179.34
+
+Target: 189.34
+Time(ms),Position(deg),Current(mA),Voltage(V),Temp(C),HW_Error
+26,179.34,0,5.00,23,0
+254,179.61,12,5.00,23,0
+481,181.46,11,5.00,23,0
+709,183.04,11,5.00,23,0
+936,184.45,12,5.00,23,0
+1163,186.03,12,5.00,23,0
+1391,187.70,12,5.00,23,0
+1618,189.11,11,5.00,23,0
+Target reached.
+
+Target: 169.34
+Time(ms),Position(deg),Current(mA),Voltage(V),Temp(C),HW_Error
+26,189.20,11,5.00,23,0
+254,188.76,-12,5.00,23,0
+481,187.26,-13,5.00,23,0
+709,185.77,-12,5.00,23,0
+937,184.18,-13,5.00,23,0
+1164,182.51,-12,5.00,23,0
+1392,180.93,-12,5.00,23,0
+1620,179.43,-12,5.00,23,0
+1848,177.85,-12,5.00,23,0
+2076,176.35,-13,5.00,23,0
+2303,174.77,-12,5.00,23,0
+2531,173.18,-13,5.00,23,0
+2758,171.69,-12,5.00,23,0
+2986,170.19,-12,5.00,23,0
+Target reached.
+
+Target: 179.34
+Time(ms),Position(deg),Current(mA),Voltage(V),Temp(C),HW_Error
+27,169.93,-12,5.00,23,0
+254,170.02,12,5.00,23,0
+481,171.51,12,5.00,23,0
+709,173.10,12,5.00,23,0
+937,174.59,12,5.00,23,0
+1164,176.26,11,5.00,23,0
+1391,177.94,12,5.00,23,0
+1619,179.26,11,5.00,23,0
+Target reached.
+
+Torque disabled.
+POWER TEST PASSED.

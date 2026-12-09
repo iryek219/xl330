@@ -1,0 +1,117 @@
+
+XL330 inspection
+============
+Communication: OK
+Model number: 1200
+Firmware version: 53
+Operating mode: 3
+Torque enable: 0
+Present position: 2033
+Present velocity: 1
+Present current: 0
+Input voltage: 50
+Temperature: 20
+Hardware error: 0
+
+XL330 movement test
+===================
+Initial position: 178.90
+
+Target: 188.90 degrees
+Actual: 178.90
+Actual: 178.90
+Actual: 180.66
+Actual: 181.90
+Actual: 183.83
+Actual: 185.24
+Actual: 186.47
+Actual: 187.97
+Target reached.
+
+Target: 168.90 degrees
+Actual: 188.06
+Actual: 188.41
+Actual: 187.18
+Actual: 185.86
+Actual: 184.36
+Actual: 182.95
+Actual: 181.98
+Actual: 180.22
+Actual: 178.90
+Actual: 177.50
+Actual: 176.09
+Actual: 174.94
+Actual: 173.54
+Actual: 171.86
+Actual: 170.19
+Actual: 169.05
+Target reached.
+
+Target: 178.90 degrees
+Actual: 169.05
+Actual: 169.49
+Actual: 170.72
+Actual: 172.13
+Actual: 173.45
+Actual: 174.86
+Actual: 176.35
+Actual: 177.76
+Actual: 178.73
+Target reached.
+
+Movement test completed.
+Torque disabled.
+
+XL330 power test
+=================
+Enter bench Idle Current as current(A) voltage(V), e.g. 0.04 5.0; or skip.
+Idle Current: 0.036 at 5.00V
+
+Initial position: 178.73
+
+Target: 188.73
+Time(ms),Position(deg),Current(mA),Voltage(V),Temp(C),HW_Error
+26,178.73,0,5.00,21,0
+255,179.17,11,5.00,21,0
+483,180.93,11,5.00,21,0
+712,182.34,10,5.00,21,0
+940,184.27,9,5.00,21,0
+1169,185.77,10,5.00,21,0
+1399,187.26,10,5.00,21,0
+1628,188.76,9,5.00,21,0
+Target reached.
+
+Target: 168.73
+Time(ms),Position(deg),Current(mA),Voltage(V),Temp(C),HW_Error
+27,188.85,0,5.00,21,0
+254,187.97,-11,5.00,21,0
+481,186.47,-11,5.00,21,0
+708,184.98,-10,5.00,21,0
+936,183.39,-10,5.00,21,0
+1163,182.07,-11,5.00,21,0
+1391,180.40,-10,5.00,21,0
+1618,178.90,-11,5.00,21,0
+1847,177.41,-11,5.00,21,0
+2076,175.82,-12,5.00,21,0
+2304,174.50,-12,5.00,21,0
+2532,172.83,-12,5.00,22,0
+2760,170.90,-10,5.00,22,0
+2989,169.40,-11,5.00,22,0
+Target reached.
+
+Target: 178.73
+Time(ms),Position(deg),Current(mA),Voltage(V),Temp(C),HW_Error
+27,169.14,-10,5.00,22,0
+254,169.49,10,5.00,22,0
+481,170.90,10,5.00,22,0
+709,172.39,11,5.00,22,0
+936,173.89,11,5.00,22,0
+1164,175.47,11,5.00,22,0
+1391,177.06,11,5.00,22,0
+1619,178.64,10,5.00,22,0
+Target reached.
+
+Torque disabled.
+Enter bench Max Current as current(A) voltage(V), e.g. 0.04 5.0; or skip.
+Max Current: 0.041 at 5.00V
+POWER TEST PASSED.
