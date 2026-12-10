@@ -1,0 +1,5 @@
+actuators,block_batch_ms,sync_batch_ms,supply_current_mA
+2,37,30.99,51
+8,149,101.82,150
+12,224,149.05,216
+18,336,219,312
