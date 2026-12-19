@@ -1,0 +1,20 @@
+
+control_cycle_20ms_08.txt: N=8, T=20 ms, measured=500, complete=True
+field (us)               mean         sd        p95        p99        max
+read_us                6186.1       29.9       6244       6268       6300
+policy_us               126.8        3.0        133        136        138
+write_us                662.9        5.1        673        673        673
+comm_us                6849.0       29.6       6905       6930       6960
+execution_us           7000.5       30.4       7061       7080       7114
+log_us                    0.0        0.0          0          0          0
+period_us             20000.0        4.2      20007      20009      20009
+lateness_us              15.7        3.1         20         22         24
+response_us            7016.2       30.6       7074       7094       7131
+Period jitter us: min=-13, max=9, p99(abs)=9, std=4.2
+Observed mean start frequency: 50.000 Hz
+Executed deadline misses: 0/500; skipped releases after measured jobs: 0
+Predicted comm: 6.880 ms; measured mean: 6.849 ms; deviation: -0.45%
+Minimum communication-only slack: 13.040 ms
+Worst execution response slack: 12.869 ms
+
+Observed Current: 149mA

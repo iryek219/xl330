@@ -1,0 +1,19 @@
+control_cycle_200ms_18_lean.txt: N=18, T=200 ms, measured=100, complete=True
+field (us)               mean         sd        p95        p99        max
+read_us               13623.1       42.9      13698      13742      13750
+policy_us               291.7        4.2        300        300        305
+write_us               1291.1        5.3       1300       1306       1307
+comm_us               14914.3       43.4      14981      15035      15047
+execution_us          15234.4       42.5      15304      15348      15362
+log_us                    0.0        0.0          0          0          0
+period_us            200000.0        3.6     200006     200008     200010
+lateness_us              15.6        2.7         19         21         21
+response_us           15250.0       42.7      15322      15364      15378
+Period jitter us: min=-8, max=10, p99(abs)=10, std=3.6
+Observed mean start frequency: 5.000 Hz
+Executed deadline misses: 0/100; skipped releases after measured jobs: 0
+Predicted comm: 14.985 ms; measured mean: 14.914 ms; deviation: -0.47%
+Minimum communication-only slack: 184.953 ms
+Worst execution response slack: 184.622 ms
+
+Observed Current: 309mA
